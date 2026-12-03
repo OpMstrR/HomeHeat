@@ -1,0 +1,5 @@
+.env
+bin/
+obj/
+appsettings.json
+/.vs/ServerDB_Completed/FileContentIndex/6042ccbb-4b93-4e92-bf5b-a62b76b481c7.vsidx
