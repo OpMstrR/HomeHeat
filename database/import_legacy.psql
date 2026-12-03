@@ -1,0 +1,42 @@
+\set ON_ERROR_STOP on
+-- Run in psql from the directory containing products.csv. Initialize 01–03 only.
+BEGIN;
+LOCK TABLE heat.products IN SHARE ROW EXCLUSIVE MODE;
+CREATE TEMP TABLE legacy_catalog (
+    id integer PRIMARY KEY, name text NOT NULL, category text NOT NULL,
+    subcategory text, price numeric NOT NULL, description text,
+    image_path text, catalog text NOT NULL
+) ON COMMIT DROP;
+\copy legacy_catalog FROM 'products.csv' WITH (FORMAT csv, HEADER true)
+DO $body$
+BEGIN
+    IF EXISTS (SELECT 1 FROM heat.products) THEN
+        RAISE EXCEPTION 'Для імпорту потрібна порожня таблиця товарів';
+    END IF;
+    IF EXISTS (
+        SELECT 1 FROM legacy_catalog l
+        LEFT JOIN heat.catalogs d ON d.code = l.catalog
+        LEFT JOIN heat.categories c ON c.catalog_id = d.id AND c.code = l.category
+        LEFT JOIN heat.subcategories s ON s.category_id = c.id AND s.code = l.subcategory
+        WHERE l.id <= 0 OR c.id IS NULL
+           OR (coalesce(l.subcategory, '') <> '' AND s.id IS NULL)
+    ) THEN
+        RAISE EXCEPTION 'Виправте невідомі коди класифікації або некоректний Id у CSV';
+    END IF;
+END
+$body$;
+INSERT INTO heat.products (id, category_id, subcategory_id, name, price, description, image_path)
+SELECT l.id, c.id, s.id, l.name, l.price, coalesce(l.description, ''), coalesce(l.image_path, '')
+FROM legacy_catalog l
+JOIN heat.catalogs d ON d.code = l.catalog
+JOIN heat.categories c ON c.catalog_id = d.id AND c.code = l.category
+LEFT JOIN heat.subcategories s ON s.category_id = c.id AND s.code = l.subcategory;
+DO $body$
+DECLARE
+    next_id integer;
+BEGIN
+    SELECT coalesce(max(id), 0) + 1 INTO next_id FROM heat.products;
+    EXECUTE format('ALTER TABLE heat.products ALTER COLUMN id RESTART WITH %s', next_id);
+END
+$body$;
+COMMIT;

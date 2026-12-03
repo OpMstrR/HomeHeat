@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товарів</title>
+    <link rel="stylesheet" href="style_f0r_all.css">
+</head>
+<body>
+    <div class="page">
+        <div class="top-bar">Безкоштовна доставка від 2000 грн 🚚</div>
+
+        <header class="header">
+
+            <h1 class="logo">
+                <img src="img/logo.svg">
+            </h1>
+
+            <div class="header-center">
+
+                <div class="catalog-title" id="catalogTitle">
+                    Бойлери
+                </div>
+
+                <div class="header-controls" id="headerControls">
+
+                    <input type="radio" name="view" id="view-tiles" checked>
+                    <label for="view-tiles">▣ Плитка</label>
+
+                    <input type="radio" name="view" id="view-list">
+                    <label for="view-list">☰ Список</label>
+
+                    <input type="radio" name="categoryFilter" id="category-all" checked>
+                    <label for="category-all">Всі</label>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <div class="sub-filter" id="subFilter"></div>
+
+        <div class="layout">
+            <aside class="sidebar">
+                <a href="main.html" class="ad-box main-page-link">
+                    ⭐ Головна сторінка
+                </a>
+                <div class="ad-box">🔥 Популярні 🔥</div>
+                <div class="ad-box">⭐ Новинки 2026</div>
+            </aside>
+
+            <main class="content">
+                <div class="products view-tiles" id="products">
+                    <div class="empty-message">Завантаження товарів...</div>
+                </div>
+            </main>
+        </div>
+
+        <footer class="footer">
+            <div>📞 +38 (099) 123-45-67</div>
+            <div>📧 info@immergas.ua</div>
+            <div>📍 Київ, Україна</div>
+        </footer>
+    </div>
+
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()"></span>
+            <div class="modal-body">
+                <div class="slides" id="modalSlides"></div>
+                <div id="modalInfo"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        
+
+        let shopData = {};
+        let allProducts = [];
+        let selectedCategory = "all";
+        let selectedSubCategory = "all";
+        let currentShopType = "boilers";
+        let currentShop = null;
+
+        function getShopType() {
+            const params = new URLSearchParams(window.location.search);
+            return params.get("shopType") || document.body.dataset.shopType || "boilers";
+        }
+
+        async function loadShopData() {
+            const response = await fetch("/api/shop-data");
+
+            if (!response.ok) {
+                throw new Error("Не вдалося завантажити категорії");
+            }
+
+            shopData = await response.json();
+        }
+
+        function safeText(value) {
+            return value === null || value === undefined ? "" : String(value);
+        }
+
+        function buildCategoryFilters() {
+            document.getElementById("catalogTitle").textContent = currentShop.title;
+            const headerControls = document.getElementById("headerControls");
+
+            Object.entries(currentShop.categories).forEach(([key, category]) => {
+                const input = document.createElement("input");
+                input.type = "radio";
+                input.name = "categoryFilter";
+                input.id = `category-${key}`;
+                input.value = key;
+
+                const label = document.createElement("label");
+                label.htmlFor = input.id;
+                label.textContent = category.label;
+
+                input.addEventListener("change", () => {
+                    selectedCategory = key;
+                    selectedSubCategory = "all";
+                    buildSubFilters();
+                    renderProducts();
+                });
+
+                headerControls.appendChild(input);
+                headerControls.appendChild(label);
+            });
+
+            document.getElementById("category-all").addEventListener("change", () => {
+                selectedCategory = "all";
+                selectedSubCategory = "all";
+                buildSubFilters();
+                renderProducts();
+            });
+        }
+
+        function buildSubFilters() {
+            const subFilter = document.getElementById("subFilter");
+            subFilter.innerHTML = "";
+
+            if (selectedCategory === "all") {
+                subFilter.classList.remove("show");
+                return;
+            }
+
+            const category = currentShop.categories[selectedCategory];
+            const subs = category && Array.isArray(category.sub) ? category.sub : [];
+
+            if (!subs.length) {
+                subFilter.classList.remove("show");
+                return;
+            }
+
+            subFilter.classList.add("show");
+
+            const titleWrap = document.createElement("div");
+            titleWrap.className = "sub-title-wrap";
+
+            const title = document.createElement("div");
+            title.className = "center-what";
+            title.textContent = category.label;
+
+            titleWrap.appendChild(title);
+            subFilter.appendChild(titleWrap);
+
+            const allInput = document.createElement("input");
+            allInput.type = "radio";
+            allInput.name = "subCategoryFilter";
+            allInput.id = "sub-all";
+            allInput.value = "all";
+            allInput.checked = true;
+            allInput.addEventListener("change", () => {
+                selectedSubCategory = "all";
+                renderProducts();
+            });
+
+            const allLabel = document.createElement("label");
+            allLabel.htmlFor = "sub-all";
+            allLabel.textContent = "Всі";
+
+            subFilter.appendChild(allInput);
+            subFilter.appendChild(allLabel);
+
+            subs.forEach(([key, labelText]) => {
+                const input = document.createElement("input");
+                input.type = "radio";
+                input.name = "subCategoryFilter";
+                input.id = `sub-${key}`;
+                input.value = key;
+
+                const label = document.createElement("label");
+                label.htmlFor = input.id;
+                label.textContent = labelText;
+
+                input.addEventListener("change", () => {
+                    selectedSubCategory = key;
+                    renderProducts();
+                });
+
+                subFilter.appendChild(input);
+                subFilter.appendChild(label);
+            });
+        }
+
+        function getCategoryLabel(categoryKey) {
+            return currentShop.categories[categoryKey]?.label || categoryKey || "";
+        }
+
+        function getSubCategoryLabel(categoryKey, subKey) {
+
+            const category = currentShop.categories[categoryKey];
+
+            if (!category || !category.sub) return subKey;
+
+            const found = category.sub.find(s => s[0] === subKey);
+
+            return found ? found[1] : subKey;
+        }
+
+        function renderProducts() {
+            const container = document.getElementById("products");
+            container.innerHTML = "";
+
+            const filtered = allProducts.filter(product => {
+                const categoryOk = selectedCategory === "all" || product.category === selectedCategory;
+                const subOk = selectedSubCategory === "all" || product.subCategory === selectedSubCategory;
+                return categoryOk && subOk;
+            });
+
+            if (!filtered.length) {
+                container.innerHTML = '<div class="empty-message">Товарів у цій категорії поки немає</div>';
+                return;
+            }
+
+            filtered.forEach(product => {
+                const card = document.createElement("div");
+                card.className = `product ${safeText(product.category)} ${safeText(product.subCategory)}`;
+
+                card.innerHTML = `
+                <div class="product__img">
+                    <img src="${safeText(product.imagePath)}" alt="${safeText(product.name)}">
+                </div>
+
+                <a class="product__title">${safeText(product.name)}</a>
+
+                <div class="product__cat">
+                    ${getCategoryLabel(product.category)}
+                    ${product.subCategory ? " • " + getSubCategoryLabel(product.category, product.subCategory) : ""}
+                </div>
+
+                <div class="product__price">
+                    ${formatPrice(product.price)} грн
+                </div>
+
+                <div class="product__desc">
+                    ${safeText(product.description)}
+                </div>
+            `;
+
+                card.addEventListener("click", () => openModal(product));
+                container.appendChild(card);
+            });
+        }
+
+        async function loadProducts() {
+            try {
+                const response = await fetch(`/api/products?shopType=${encodeURIComponent(currentShopType)}`);
+                if (!response.ok) throw new Error("Помилка завантаження товарів");
+                allProducts = await response.json();
+                renderProducts();
+            } catch (error) {
+                document.getElementById("products").innerHTML = `
+                    <div class="empty-message">Немає підключення до бази даних або сервер не відповідає</div>
+                `;
+                console.error(error);
+            }
+        }
+
+        function openModal(product) {
+            console.log(product);
+
+            const modal = document.getElementById("productModal");
+            const slides = document.getElementById("modalSlides");
+            const info = document.getElementById("modalInfo");
+
+            slides.innerHTML = `<img src="${safeText(product.imagePath)}" alt="${safeText(product.name)}">`;
+            info.innerHTML = `
+            <h2>${safeText(product.name)}</h2>
+
+            <div class="modal-category">
+                ${getCategoryLabel(product.category)}
+                ${product.subCategory ? " • " + getSubCategoryLabel(product.category, product.subCategory) : ""}
+            </div>
+
+            <div class="modal-price">
+                <span class="price-label">Ціна:</span>
+                <span class="price-value">${formatPrice(product.price)} грн</span>
+            </div>
+
+    <p>${safeText(product.description)}</p>
+`;
+
+            modal.style.display = "flex";
+        }
+
+        function closeModal() {
+            document.getElementById("productModal").style.display = "none";
+        }
+
+        window.addEventListener("click", function(event) {
+            const modal = document.getElementById("productModal");
+            if (event.target === modal) closeModal();
+        });
+
+        document.getElementById("view-tiles").addEventListener("change", () => {
+            const products = document.getElementById("products");
+            products.classList.remove("view-list");
+            products.classList.add("view-tiles");
+        });
+
+        document.getElementById("view-list").addEventListener("change", () => {
+            const products = document.getElementById("products");
+            products.classList.remove("view-tiles");
+            products.classList.add("view-list");
+        });
+
+
+        function formatPrice(price) {
+            return Number(price).toLocaleString('uk-UA');
+        }
+
+
+        async function initCatalog() {
+            try {
+                await loadShopData();
+
+                currentShopType = getShopType();
+                currentShop = shopData[currentShopType] || shopData.boilers;
+
+                buildCategoryFilters();
+                buildSubFilters();
+                loadProducts();
+            } catch (error) {
+                document.getElementById("products").innerHTML = `
+            <div class="empty-message">Помилка завантаження категорій</div>
+        `;
+                console.error(error);
+            }
+        }
+
+        initCatalog();
+    </script>
+</body>
+</html>

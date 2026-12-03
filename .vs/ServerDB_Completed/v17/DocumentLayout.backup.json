@@ -1,0 +1,397 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\.gitattributes||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:.gitattributes||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\.env.example||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:.env.example||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\serverdb.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:serverdb.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\serverdb.slnlaunch||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:serverdb.slnlaunch||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\database\\02_api.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:database\\02_api.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\wwwroot\\main.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:wwwroot\\main.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\wwwroot\\accesories.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:wwwroot\\accesories.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\wwwroot\\nasosu.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:wwwroot\\nasosu.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\wwwroot\\img\\logo.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:wwwroot\\img\\logo.svg||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\wwwroot\\img\\kotly.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:wwwroot\\img\\kotly.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\wwwroot\\img\\kolonku.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:wwwroot\\img\\kolonku.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\wwwroot\\img\\conducioneru.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:wwwroot\\img\\conducioneru.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\wwwroot\\img\\boiler.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:wwwroot\\img\\boiler.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\compose.yaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:compose.yaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|c:\\users\\eluk\\desktop\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430 \u0442\u043F\u0431\u0434\\homeheat\\database\\02_api.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2CBE31A-5959-4CB2-9CB5-57D212F07A0D}|ServerDB_Completed.csproj|solutionrelative:database\\02_api.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:19:36.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": ".gitattributes",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\.gitattributes",
+              "RelativeDocumentMoniker": ".gitattributes",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\.gitattributes",
+              "RelativeToolTip": ".gitattributes",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T14:19:05.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T14:19:02.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T14:18:59.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ServerDB.slnLaunch",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\ServerDB.slnLaunch",
+              "RelativeDocumentMoniker": "ServerDB.slnLaunch",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\ServerDB.slnLaunch",
+              "RelativeToolTip": "ServerDB.slnLaunch",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T14:05:05.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServerDB.http",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\ServerDB.http",
+              "RelativeDocumentMoniker": "ServerDB.http",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\ServerDB.http",
+              "RelativeToolTip": "ServerDB.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-02T14:04:42.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "02_api.sql ",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\database\\02_api.sql",
+              "RelativeDocumentMoniker": "database\\02_api.sql",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\database\\02_api.sql",
+              "RelativeToolTip": "database\\02_api.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-02T14:02:05.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "main.html",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\main.html",
+              "RelativeDocumentMoniker": "wwwroot\\main.html",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\main.html",
+              "RelativeToolTip": "wwwroot\\main.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-02T14:01:51.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T13:58:01.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T13:57:51.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T13:57:32.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-02T13:56:07.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "nasosu.html",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\nasosu.html",
+              "RelativeDocumentMoniker": "wwwroot\\nasosu.html",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\nasosu.html",
+              "RelativeToolTip": "wwwroot\\nasosu.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-02T14:01:45.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "logo.svg",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\logo.svg",
+              "RelativeDocumentMoniker": "wwwroot\\img\\logo.svg",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\logo.svg",
+              "RelativeToolTip": "wwwroot\\img\\logo.svg",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVDhPjVNLSFRRGP7unTsz9w75uOaMZlMNpo1aFFJRodRGN7UwatMiKgga3JgVRBSNSA8RooUFLRycCCpc9ITIFi0EW\u002BhCW/gONYUcxplsQL13nKv3dM6ZGV\u002BE9N37c\u002B455/\u002B\u002B/7s/5whYA7/fP5L63BSCIDxvbGxsAiEktZQEE6Brm6K1tXWS5TU0NNQyjsiZKQgCBgBChQ2Q\u002BfswpytgDLmg9zihD9XBNJfhcrlstPoeqlVPRS6uCBDy1broLnN29PkxPeaFFmpC79gOdEu9sB8KQRt\u002Bz/NUVbUGAoGpJIfc5j2gZIuv3fam/sCNGrdjGLGwE23hR\u002BiMeBCKAbXlOTgfr0VW9QfqD4iEZ5BIJNAWDI5yB75X0tXqwrc1JZk90MKVUEq/4UplFc4W5UKwiHjaO4tx90NWiYfT5cQuj4dRITLrZfn9104XtOD3\u002BE4z7/BrqIoKZ4YM37E8XNifA4vdiuCIApPzWY9Wmy9h6UfOpd13t89FstEceyF2PJlAfNHkm6y6xSbxcTASpyuMyFT4NoeI6PV6mzEvvIy0oO\u002BXPVGULaMs186jVLVil0zzF\u002BI4ki\u002BnqjP\u002BGgemrp0Z\u002BHn8T0d0nyrOTky\u002B8x0tNoxE0iZrcSqXz5lAcroCcXkeBcGpyzcnowRTDk9xoDuEmbkE5vRlfB6cRcWzIXibv\u002BNTf5ST0y7SEBa6MGIaOFje2VUnZSgPTFECMZM9YCeLde6cdwvuVLlXrVMFWXGAHqRRaUlDezyEic6tlbFBbW/oS8nHbf0RDZIooDDLipPeTJwozIJJH4EIoG/y1/6Fe/5bj6lFousa0WjoWjoWiLYhGNidWHcXDNhOsVGWFSg0ZCUdDigbIo11Zv73Oq8C\u002BAsr5V2IWWNA0gAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-12-02T14:01:39.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T13:57:57.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "kotly.png",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\kotly.png",
+              "RelativeDocumentMoniker": "wwwroot\\img\\kotly.png",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\kotly.png",
+              "RelativeToolTip": "wwwroot\\img\\kotly.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-12-02T14:01:36.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "kolonku.png",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\kolonku.png",
+              "RelativeDocumentMoniker": "wwwroot\\img\\kolonku.png",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\kolonku.png",
+              "RelativeToolTip": "wwwroot\\img\\kolonku.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-12-02T14:01:34.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": ".env.example",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\.env.example",
+              "RelativeDocumentMoniker": ".env.example",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\.env.example",
+              "RelativeToolTip": ".env.example",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T13:57:33.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "conducioneru.png",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\conducioneru.png",
+              "RelativeDocumentMoniker": "wwwroot\\img\\conducioneru.png",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\conducioneru.png",
+              "RelativeToolTip": "wwwroot\\img\\conducioneru.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-12-02T14:01:31.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "boiler.png",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\boiler.png",
+              "RelativeDocumentMoniker": "wwwroot\\img\\boiler.png",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\img\\boiler.png",
+              "RelativeToolTip": "wwwroot\\img\\boiler.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-12-02T14:01:26.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "compose.yaml",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\compose.yaml",
+              "RelativeDocumentMoniker": "compose.yaml",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\compose.yaml",
+              "RelativeToolTip": "compose.yaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-12-02T13:57:52.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "accesories.html",
+              "DocumentMoniker": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\accesories.html",
+              "RelativeDocumentMoniker": "wwwroot\\accesories.html",
+              "ToolTip": "C:\\Users\\ELUK\\Desktop\\\u041A\u0423\u0420\u0421\u041E\u0412\u0410 \u0422\u041F\u0411\u0414\\HomeHeat\\wwwroot\\accesories.html",
+              "RelativeToolTip": "wwwroot\\accesories.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-02T13:55:53.196Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

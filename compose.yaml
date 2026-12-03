@@ -1,0 +1,38 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: homeheat
+      POSTGRES_USER: homeheat
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:5052:5432"
+    volumes:
+      - homeheat_data:/var/lib/postgresql/data
+      - ./database/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./database/02_api.sql:/docker-entrypoint-initdb.d/02_api.sql:ro
+      - ./database/03_taxonomy.sql:/docker-entrypoint-initdb.d/03_taxonomy.sql:ro
+      - ./database/04_demo.sql:/docker-entrypoint-initdb.d/04_demo.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U homeheat -d homeheat -h 127.0.0.1"]
+      interval: 4s
+      timeout: 4s
+      retries: 15
+  app:
+    build: .
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__DefaultConnection: Host=db;Database=homeheat;Username=homeheat;Password=${DB_PASSWORD}
+      Jwt__Key: ${JWT_KEY:?Set JWT_KEY in .env}
+      HomeHeat__AdminUser: ${ADMIN_USER:-admin}
+      HomeHeat__AdminPassword: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD in .env}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:5051:8080"
+    volumes:
+      - product_images:/app/wwwroot/uploads
+volumes:
+  homeheat_data:
+  product_images:

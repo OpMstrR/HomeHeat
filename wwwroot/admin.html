@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адмін панель</title>
+    <link rel="stylesheet" href="style_f0r_all.css">
+</head>
+<body>
+    <div class="admin-page">
+
+
+        <div id="loginBlock" class="admin-card">
+            <h3>Вхід до Адмін панелі</h3>
+
+            <input id="username" placeholder="Логін"><br><br>
+
+            <input id="password" type="password" placeholder="Пароль"><br><br>
+
+            <button onclick="login()" class="btn">Увійти</button>
+        </div>
+
+
+        <div id="headButtons" class="admin-card" style="display:none;">
+            <h2>Адмін панель</h2>
+
+            <button onclick="logout()" class="btn btn-danger">
+                Вийти з адмін аккаунта
+            </button>
+
+            <button onclick="goToMain()" class="btn btn-secondary">
+                Перейти на основний сайт
+            </button>
+        </div>
+
+
+        <div id="adminBlock" class="admin-card" style="display:none;">
+            <h3 id="formTitle">Додати товар</h3>
+
+            <div class="admin-form">
+                <select id="shopType" onchange="changeShopType()">
+                    <option value="boilers">Бойлери</option>
+                    <option value="kotly">Котли</option>
+                    <option value="kolonku">Колонки</option>
+                    <option value="nasosu">Насоси</option>
+                    <option value="conducioneru">Кондиціонери</option>
+                    <option value="accesories">Аксесуари</option>
+                </select>
+
+                <input id="name" placeholder="Назва">
+
+                <select id="category" onchange="updateSubCategories()"></select>
+                <select id="subCategory"></select>
+
+                <input id="price" type="number" placeholder="Ціна">
+                <input type="file" id="image">
+
+                <textarea id="description" placeholder="Опис"></textarea>
+
+                <input type="hidden" id="editId">
+
+                <div class="admin-actions full-row">
+                    <button id="submitBtn" onclick="saveProduct()" class="btn">Додати товар</button>
+                    <button onclick="resetForm()" type="button" class="btn btn-secondary">Очистити форму</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="productsBlock" class="admin-card" style="display:none;">
+            <h3 id="productsTitle">Існуючі товари</h3>
+            <div id="productsList"></div>
+        </div>
+    </div>
+
+    <script>
+        let currentEditId = null;
+
+
+
+        async function login() {
+            const response = await fetch("/api/auth/login", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    username: document.getElementById("username").value,
+                    password: document.getElementById("password").value
+                })
+            });
+
+            if (!response.ok) {
+                alert("Невірний логін або пароль");
+                return;
+            }
+
+            const data = await response.json();
+            localStorage.setItem("token", data.token);
+            alert("Вхід виконано!");
+            checkAuth();
+        }
+        //Buttons Head
+        function logout() {
+            localStorage.removeItem("token");
+            location.reload();
+        }
+
+        function goToMain() {
+            window.location.href = "main.html";
+        }
+
+        //зробив джсон замість хардкоду
+        let shopData = {};
+
+        
+        async function loadShopData() {
+            const response = await fetch("/api/shop-data");
+
+            if (!response.ok) {
+                alert("Не вдалося завантажити категорії");
+                return;
+            }
+
+            shopData = await response.json();
+        }
+
+        
+
+        function updateCategories() {
+            const shopType = document.getElementById("shopType").value;
+            const categorySelect = document.getElementById("category");
+            categorySelect.innerHTML = "";
+
+            if (!shopData[shopType]) {
+                return;
+            }
+
+            const categories = shopData[shopType].categories;
+
+            for (const key in categories) {
+                const option = document.createElement("option");
+                option.value = key;
+                option.textContent = categories[key].label;
+                categorySelect.appendChild(option);
+            }
+
+            updateSubCategories();
+        }
+
+        function updateSubCategories() {
+            const shopType = document.getElementById("shopType").value;
+            const category = document.getElementById("category").value;
+            const subCategorySelect = document.getElementById("subCategory");
+            subCategorySelect.innerHTML = "";
+
+            if (!shopData[shopType] || !shopData[shopType].categories[category]) {
+                return;
+            }
+
+            const subs = shopData[shopType].categories[category].sub || [];
+
+            if (!subs.length) {
+                const option = document.createElement("option");
+                option.value = "";
+                option.textContent = "Без підкатегорії";
+                subCategorySelect.appendChild(option);
+                return;
+            }
+
+            subs.forEach(sub => {
+                const option = document.createElement("option");
+                option.value = sub[0];
+                option.textContent = sub[1];
+                subCategorySelect.appendChild(option);
+            });
+        }
+
+        //використав новий джсон файл
+        function updateProductsTitle() {
+            const shopType = document.getElementById("shopType").value;
+
+            const title = shopData[shopType]?.title || "";
+
+            document.getElementById("productsTitle").textContent =
+                `Існуючі товари в розділі "${title}"`;
+        }
+
+
+        function changeShopType() {
+            resetForm(false);
+            updateCategories();
+            updateProductsTitle();
+            loadAdminProducts();
+        }
+
+        async function loadAdminProducts() {
+            const shopType = document.getElementById("shopType").value;
+            const response = await fetch(`/api/products?shopType=${encodeURIComponent(shopType)}`);
+            const products = await response.json();
+            const container = document.getElementById("productsList");
+            container.innerHTML = "";
+
+            if (!products.length) {
+                container.innerHTML = '<div class="empty-message">Товарів поки немає</div>';
+                return;
+            }
+
+            products.forEach(product => {
+                const item = document.createElement("div");
+                item.className = "admin-product" + (currentEditId === product.id ? " editing" : "");
+
+                item.innerHTML = `
+                    <img src="${product.imagePath || ""}" alt="${product.name || ""}">
+                    <div>
+                        <div class="admin-product-title">${product.name || "Без назви"}</div>
+                        <div class="admin-product-meta">
+                            ${product.price || 0} грн<br>
+                            Магазин: ${product.shopType || shopType}<br>
+                            Категорія: ${product.category || ""}<br>
+                            ${currentEditId === product.id ? '<span style="color:red;font-weight:bold;">✏️ Редагується</span>' : ''}
+                        </div>
+                    </div>
+                    <div class="admin-actions">
+                        <button onclick="editProduct(${product.id})" class="btn">Редагувати</button>
+                        <button onclick="deleteProduct(${product.id})" class="btn btn-danger">Видалити</button>
+                    </div>
+                `;
+
+                container.appendChild(item);
+            });
+        }
+
+        async function saveProduct() {
+            const editId = document.getElementById("editId").value;
+            const token = localStorage.getItem("token");
+
+            if (!token) {
+                alert("Спочатку увійдіть!");
+                return;
+            }
+
+            if (editId) {
+                await updateProduct(editId, token);
+            } else {
+                await addProduct(token);
+            }
+        }
+
+        async function updateProduct(editId, token) {
+            const product = {
+                name: document.getElementById("name").value,
+                category: document.getElementById("category").value,
+                subCategory: document.getElementById("subCategory").value,
+                price: parseFloat(document.getElementById("price").value),
+                description: document.getElementById("description").value,
+                shopType: document.getElementById("shopType").value
+            };
+
+            const response = await fetch(`/api/products/${editId}`, {
+                method: "PUT",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Authorization": "Bearer " + token
+                },
+                body: JSON.stringify(product)
+            });
+
+            if (response.ok) {
+                alert("Товар оновлено!");
+                resetForm();
+                loadAdminProducts();
+            } else {
+                alert(await response.text());
+            }
+        }
+
+        async function addProduct(token) {
+            const imageFile = document.getElementById("image").files[0];
+            if (!imageFile) {
+                alert("Оберіть фото!");
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append("name", document.getElementById("name").value);
+            formData.append("category", document.getElementById("category").value);
+            formData.append("subCategory", document.getElementById("subCategory").value);
+            formData.append("price", document.getElementById("price").value);
+            formData.append("description", document.getElementById("description").value);
+            formData.append("shopType", document.getElementById("shopType").value);
+            formData.append("image", imageFile);
+
+            const response = await fetch("/api/products/upload", {
+                method: "POST",
+                headers: { "Authorization": "Bearer " + token },
+                body: formData
+            });
+
+            if (response.ok) {
+                alert("Товар додано!");
+                resetForm();
+                loadAdminProducts();
+            } else {
+                alert(await response.text());
+            }
+        }
+
+        async function deleteProduct(id) {
+            const token = localStorage.getItem("token");
+            if (!confirm("Видалити товар?")) return;
+
+            const response = await fetch(`/api/products/${id}`, {
+                method: "DELETE",
+                headers: { "Authorization": "Bearer " + token }
+            });
+
+            if (response.ok) {
+                alert("Товар видалено");
+                loadAdminProducts();
+            } else {
+                alert("Помилка видалення");
+            }
+        }
+
+        async function editProduct(id) {
+            const shopType = document.getElementById("shopType").value;
+            currentEditId = id;
+
+            const response = await fetch(`/api/products?shopType=${encodeURIComponent(shopType)}`);
+            const products = await response.json();
+            const product = products.find(p => p.id === id);
+
+            if (!product) return;
+
+            document.getElementById("formTitle").innerText = "Редагування товару";
+            document.getElementById("submitBtn").innerText = "Оновити товар";
+            document.getElementById("editId").value = product.id;
+            document.getElementById("name").value = product.name || "";
+            document.getElementById("price").value = product.price || "";
+            document.getElementById("description").value = product.description || "";
+            document.getElementById("category").value = product.category || "";
+            updateSubCategories();
+            document.getElementById("subCategory").value = product.subCategory || "";
+
+            loadAdminProducts();
+            window.scrollTo(0, 0);
+        }
+
+        function resetForm(resetEdit = true) {
+            document.getElementById("name").value = "";
+            document.getElementById("price").value = "";
+            document.getElementById("description").value = "";
+            document.getElementById("image").value = "";
+
+            if (resetEdit) {
+                currentEditId = null;
+                document.getElementById("editId").value = "";
+                document.getElementById("formTitle").innerText = "Додати товар";
+                document.getElementById("submitBtn").innerText = "Додати товар";
+            }
+        }
+
+        function checkAuth() {
+            const token = localStorage.getItem("token");
+
+            if (token) {
+                document.getElementById("loginBlock").style.display = "none";
+                document.getElementById("headButtons").style.display = "block";
+                document.getElementById("adminBlock").style.display = "block";
+                document.getElementById("productsBlock").style.display = "block";
+                loadAdminProducts();
+            }
+        }
+
+        async function initAdmin() {
+            await loadShopData();
+            updateProductsTitle();
+            updateCategories();
+            checkAuth();
+        }
+
+        initAdmin();
+    </script>
+</body>
+</html>

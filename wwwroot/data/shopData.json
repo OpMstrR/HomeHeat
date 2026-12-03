@@ -1,0 +1,120 @@
+{
+  "boilers": {
+    "title": "Бойлери",
+    "categories": {
+      "suhyi_ten": {
+        "label": "Сухий ТЕН",
+        "sub": [
+          [ "krugli", "Круглі" ],
+          [ "ploski", "Плоскі" ],
+          [ "verticalny", "Вертикальні" ],
+          [ "horizontalny", "Горизонтальні" ],
+          [ "uni", "Універсальні" ]
+        ]
+      },
+      "mokryi_ten": {
+        "label": "Мокрий ТЕН",
+        "sub": [
+          [ "krugli", "Круглі" ],
+          [ "ploski", "Плоскі" ],
+          [ "verticalny", "Вертикальні" ],
+          [ "horizontalny", "Горизонтальні" ],
+          [ "uni", "Універсальні" ]
+        ]
+      }
+    }
+  },
+  "kotly": {
+    "title": "Котли",
+    "categories": {
+      "condensing": {
+        "label": "Конденсаційні",
+        "sub": [
+          [ "solo", "Одноконтурні" ],
+          [ "double", "Двоконтурні" ],
+          [ "with_boyler", "З вбудованим бойлером" ]
+        ]
+      },
+      "traditional": {
+        "label": "Традиційні",
+        "sub": [
+          [ "solo", "Одноконтурні" ],
+          [ "double", "Двоконтурні" ],
+          [ "with_boyler", "З вбудованим бойлером" ]
+        ]
+      },
+      "high_power": {
+        "label": "Високої потужності",
+        "sub": [
+          [ "solo", "Одноконтурні" ],
+          [ "double", "Двоконтурні" ],
+          [ "with_boyler", "З вбудованим бойлером" ]
+        ]
+      }
+    }
+  },
+  "kolonku": {
+    "title": "Колонки",
+    "categories": {
+      "gas": {
+        "label": "Газові",
+        "sub": []
+      },
+      "turbo": {
+        "label": "Турбовані",
+        "sub": []
+      },
+      "dimohid": {
+        "label": "Димохідні",
+        "sub": []
+      }
+    }
+  },
+  "nasosu": {
+    "title": "Насоси",
+    "categories": {
+      "split": {
+        "label": "Спліт",
+        "sub": []
+      },
+      "monoblock": {
+        "label": "Моноблок",
+        "sub": []
+      }
+    }
+  },
+  "conducioneru": {
+    "title": "Кондиціонери",
+    "categories": {
+      "split": {
+        "label": "Спліт",
+        "sub": []
+      },
+      "multi": {
+        "label": "Мульт-спліт",
+        "sub": []
+      },
+      "mobile": {
+        "label": "Мобільні",
+        "sub": []
+      }
+    }
+  },
+  "accesories": {
+    "title": "Аксесуари",
+    "categories": {
+      "kotl": {
+        "label": "Для котлів",
+        "sub": []
+      },
+      "nasos": {
+        "label": "Для насосів",
+        "sub": []
+      },
+      "kondc": {
+        "label": "Для кондиціонерів",
+        "sub": []
+      }
+    }
+  }
+}

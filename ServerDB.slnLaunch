@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "ServerDB_Completed.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
